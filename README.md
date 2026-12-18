@@ -3,7 +3,7 @@
 Script to automate the signup flow on https://authorized-partner.vercel.app/ using Python and Playwright.
 
 ## Demo Video
-Link:https://drive.google.com/file/d/1CB0K0Jfb36o7Dvj4F476GmP_wwNSWPEO/view?usp=sharing
+Link: https://drive.google.com/file/d/1CB0K0Jfb36o7Dvj4F476GmP_wwNSWPEO/view?usp=sharing
 
 ## Setup & Environment
 - OS: Ubuntu Linux
