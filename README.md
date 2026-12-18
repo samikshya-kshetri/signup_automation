@@ -1,4 +1,4 @@
-#Signup Automation
+# Signup Automation
 
 Script to automate the signup flow on https://authorized-partner.vercel.app/ using Python and Playwright.
 
